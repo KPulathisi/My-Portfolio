@@ -25,7 +25,7 @@ window.PROJECTS = [
       "Local admin panel for species & content"
     ],
     stack: ["Vue 3", "Vite", "GSAP", "Gemini API", "Cloudflare Workers", "GitHub Actions"],
-    live: "https://kpulathisi.github.io/Ceylon-Serpents/",
+    live: "https://ceylonserpents.pages.dev/",
     repo: "https://github.com/KPulathisi/Ceylon-Serpents",
     screenshots: [],
     accent: "#7ad7ff"
