@@ -113,6 +113,22 @@ window.PROJECTS = [
   }
 ];
 
+/* Freelance client projects — listed under "Freelance projects". */
+window.FREELANCE_PROJECTS = [
+  {
+    title: "Ryu Japanese Language Academy: Attendance & Payments System",
+    note: "QR gate scanner with photo check and late-arrival flags, student portal with attendance calendar, PayHere fee payments, slip uploads and streamed video lessons, plus an admin panel for batches, timetables and reports",
+    stack: "Laravel 12 · Vue 3 · Inertia.js · MySQL · PayHere · Bunny Stream",
+    year: "2026"
+  },
+  {
+    title: "Haalmasso+: Seasoning Brand Storefront",
+    note: "Rebranded the storefront with a 3D Three.js hero where the product pouch flips on scroll, GSAP scroll animations and cart/checkout fixes",
+    stack: "Next.js 16 · React 19 · TypeScript · Three.js · GSAP",
+    year: "2026"
+  }
+];
+
 /* Team & open-source contributions — listed under "Team contributions".
    role: what YOU did on the project (shown in the list). */
 window.MORE_PROJECTS = [
@@ -148,7 +164,7 @@ window.MORE_PROJECTS = [
   },
   {
     title: "NIS - National Immunization System",
-    note: "Designed newborn registration modules with validated vaccine data entry",
+    note: "Built newborn registration with validated vaccine entry",
     stack: "Java Swing · MySQL",
     repo: "https://github.com/TANCodeZen/Group-Project"
   }

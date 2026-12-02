@@ -53,6 +53,11 @@
     track.appendChild(el);
   });
 
+  const freelance = $("#freelanceList");
+  if (freelance) freelance.innerHTML = (window.FREELANCE_PROJECTS || [])
+    .map((m) => `<li class="reveal"><a><span class="more__name">${m.title}<span class="more__note">${m.note}</span></span><span class="more__stack mono">${m.stack}</span><span class="more__arrow" aria-hidden="true">${m.year || ""}</span></a></li>`)
+    .join("");
+
   $("#moreList").innerHTML = (window.MORE_PROJECTS || [])
     .map((m) => {
       const inner = `<span class="more__name">${m.title}<span class="more__note">${m.note}</span></span><span class="more__stack mono">${m.stack}</span><span class="more__arrow" aria-hidden="true">${m.repo ? "↗" : ""}</span>`;
@@ -184,7 +189,7 @@
   /* ------------------------------------------------------------------
      Typed role text
   ------------------------------------------------------------------ */
-  const phrases = ["building full-stack web apps", "shipping Laravel + Vue apps", "crafting React + Next.js interfaces", "designing clean databases", "building APIs that scale", "turning ideas into products"];
+  const phrases = ["building full-stack web apps", "shipping Laravel + Vue apps", "crafting React + Next.js interfaces", "designing clean databases", "animating the web with Three.js + GSAP", "building APIs that scale", "turning ideas into products"];
   const typed = $("#typed");
   let pi = 0;
   function cycle() {
